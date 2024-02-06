@@ -5,3 +5,6 @@ Please be aware, that this tool is only available on Linux and Windows
 
 ## Install llama 2 model
 use the following command: ollama run llama2
+
+## Finetuning
+Finetune datasets are on huggingface
